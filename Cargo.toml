@@ -34,7 +34,7 @@ embassy-net = { version = "0.9", features = ["tcp", "udp", "medium-ethernet", "p
 embassy-net-driver = "0.2"
 embassy-time = { version = "0.5", features = ["tick-hz-1_000_000"] }
 embassy-time-driver = "0.2"
-embassy-sync = "0.8"
+embassy-sync = "0.9"
 embassy-futures = "0.1"
 embedded-io-async = "0.7"
 
@@ -49,7 +49,7 @@ embclox-e1000 = { path = "crates/embclox-e1000" }
 embclox-hal-x86 = { path = "crates/embclox-hal-x86" }
 embclox-test-macros = { path = "crates/embclox-test-macros" }
 x86_64 = "0.15"
-uart_16550 = "0.9"
+uart_16550 = "0.10"
 
 # Utilities
 log = "0.4"
